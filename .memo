@@ -1,0 +1,33 @@
+views書く
+publicにcss書く
+
+コントローラ作成
+ルーティング設定
+http://localhost/でindex表示
+
+userがフォーム入力送信
+Routeがconfirm指定　コントローラとアクションも指定　この時URLとHTTPをみる　postの中にデータある
+コントローラは入力されたデータを変数に入れる　viewにそのまま渡す
+viewはconfirm画面表示
+
+userがOKボタン押す
+Routeが最後のthanks画面指定　コントローラ、アクションも指定
+コントローラは入力されたデータを変数に入れる
+migration作成　テーブル内容書く
+書き終わったら実行
+myadminで確認
+DBに追加したいから、モデル作成　モデル作ったらコントローラに記載する
+モデルページには追記OKのやつ use 書く
+コントローラに追記　DBに追加指示とviewにthanks表示指示
+viewが表示
+
+
+バリデーション
+リクエスト作成
+authorize()　誰でもだったらtrue
+rules()　弾きたい条件
+message() エラー分
+コントローラのuse変更
+Request→引数名変更　このメソッド実行する前にチェックしてくれる
+index.bladeに追記　エラー分出すところと、間違ってた時に残す挙動
+
